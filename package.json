@@ -1,0 +1,21 @@
+{
+  "name": "ai_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^2.10.0",
+    "exec": "^0.2.1",
+    "fs": "^0.0.1-security",
+    "os": "^0.1.2",
+    "promisify": "^0.0.3",
+    "readline-sync": "^1.4.10",
+    "util": "^0.12.5"
+  }
+}
